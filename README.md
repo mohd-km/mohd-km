@@ -1,6 +1,6 @@
 # Mohammed KM
 
-I enjoy building live projects. Alongside them, I build useful tools and share some as open source so others can use them too. [mohammed-km.in/projects](https://www.mohammed-km.in/projects).
+I enjoy building useful tools along with live projects and sharing some of them as open source for others also to use. [mohammed-km.in/projects](https://www.mohammed-km.in/projects).
 
 ## Projects
 
