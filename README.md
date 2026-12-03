@@ -2,7 +2,7 @@
 
 I enjoy making useful tools and sharing some of them as open source. [See what I’m working on](https://www.mohammed-km.in/projects).
 
-## Try a project
+## Projects
 
 | Project | What it does | Try it | Code |
 | --- | --- | --- | --- |
@@ -14,6 +14,6 @@ I enjoy making useful tools and sharing some of them as open source. [See what I
 | Agent Engine | Route AI tasks between computers and cloud servers | [Demo](https://engine.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-engine) |
 | Telegram Agent | Start tasks and review approvals in Telegram | [Demo](https://telegram.mohammed-km.in) | [Repository](https://github.com/mohd-km/telegram-agent) |
 | AI Voice Desk | Start or continue a task on a phone call | [Demo](https://voice.mohammed-km.in) | [Repository](https://github.com/mohd-km/voice-agent-bridge) |
-| Digital Brain Architecture | A shared Markdown workspace that lets work continue across devices | [Walkthrough](https://brain.mohammed-km.in) | |
+| Digital Brain Architecture | A shared Markdown workspace lets a task start in Telegram, on a call, by email or in a browser and continue on another device. The walkthrough shows how a task is handed off to a cloud server. | [Walkthrough](https://brain.mohammed-km.in) | |
 
 Several of the tools here grew out of the Digital Brain project. You can try them in the browser or open a repository for setup instructions.
