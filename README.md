@@ -1,6 +1,6 @@
 # Mohammed KM
 
-I enjoy making useful tools and sharing some of them as open source. [See what I’m working on](https://www.mohammed-km.in/projects).
+I enjoy making useful tools and sharing some of them as open source. [mohammed-km.in/projects](https://www.mohammed-km.in/projects).
 
 ## Projects
 
