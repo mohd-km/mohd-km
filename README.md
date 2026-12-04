@@ -14,6 +14,8 @@ I enjoy building useful tools along with live projects and sharing some of them 
 | Build Pipeline | Take a software idea through planning, building and testing | [Demo](https://builds.mohammed-km.in) | [Repository](https://github.com/mohd-km/build-pipeline) |
 | People Network | Keep track of contacts, meetings and introductions | [Demo](https://people.mohammed-km.in) | [Repository](https://github.com/mohd-km/people-network) |
 | Telegram Agent | Start tasks and review approvals in Telegram | [Demo](https://telegram.mohammed-km.in) | [Repository](https://github.com/mohd-km/telegram-agent) |
+| MCP Connector Hub | Connect any AI agent to spoke MCP tools through one lean 3-tool gateway | [Demo](https://mcp.mohammed-km.in) | [Repository](https://github.com/mohd-km/mcp-connector-hub) |
+| Inbound Email Agent | Email tasks to a verified single-owner agent webhook with an audit trail | [Demo](https://mail.mohammed-km.in) | [Repository](https://github.com/mohd-km/inbound-email-agent) |
 | Health Companion | Built for myself and my parents to track workouts, habits and diet | [Demo](https://fitness.mohammed-km.in) | [Repository](https://github.com/mohd-km/health-companion) |
 | Education Companion | Built for my mother's degree to organize study tutoring, tasks and notes | [Demo](https://study.mohammed-km.in) | [Repository](https://github.com/mohd-km/education-companion) |
 
