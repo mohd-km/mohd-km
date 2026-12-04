@@ -14,6 +14,7 @@ I enjoy building useful tools along with live projects and sharing some of them 
 | Build Pipeline | Take a software idea through planning, building and testing | [Demo](https://builds.mohammed-km.in) | [Repository](https://github.com/mohd-km/build-pipeline) |
 | People Network | Keep track of contacts, meetings and introductions | [Demo](https://people.mohammed-km.in) | [Repository](https://github.com/mohd-km/people-network) |
 | Telegram Agent | Start tasks and review approvals in Telegram | [Demo](https://telegram.mohammed-km.in) | [Repository](https://github.com/mohd-km/telegram-agent) |
-| Health Companion | Follow workouts and plan meals | [Demo](https://fitness.mohammed-km.in) | [Repository](https://github.com/mohd-km/health-companion) |
+| Health Companion | Built for myself and my parents to track workouts, habits and diet | [Demo](https://fitness.mohammed-km.in) | [Repository](https://github.com/mohd-km/health-companion) |
+| Education Companion | Built for my mother's degree to organize study tutoring, tasks and notes | [Demo](https://study.mohammed-km.in) | [Repository](https://github.com/mohd-km/education-companion) |
 
 Several of the tools here grew out of the Digital Brain project. You can try them in the browser or open a repository for setup instructions.
