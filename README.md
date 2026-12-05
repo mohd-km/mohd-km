@@ -10,7 +10,7 @@ I enjoy building useful tools along with live projects and sharing some of them 
 | Agent Engine | Classify task complexity in 0 ms and route AI tasks between computers and cloud servers | [Demo](https://engine.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-engine) |
 | Agent Intent Router | Classify tasks across nine departments and route tools and playbooks in 0 ms | [Demo](https://router.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-intent-router) |
 | AI Voice Desk | Start or continue a task on a phone call | [Demo](https://voice.mohammed-km.in) | [Repository](https://github.com/mohd-km/voice-agent-bridge) |
-| Memory Hub | Track AI tasks and review approvals | [Demo](https://hub.mohammed-km.in) | [Repository](https://github.com/mohd-km/memory-hub) |
+| Memory Hub | Share one universal task thread across Telegram, voice, web apps, Antigravity, Codex, and Claude with approvals and queues | [Demo](https://hub.mohammed-km.in) | [Repository](https://github.com/mohd-km/memory-hub) |
 | Research Desk | Read, refine and export research reports | [Demo](https://desk.mohammed-km.in) | [Repository](https://github.com/mohd-km/research-desk) |
 | Build Pipeline | Take a software idea through planning, building and testing | [Demo](https://builds.mohammed-km.in) | [Repository](https://github.com/mohd-km/build-pipeline) |
 | People Network | Keep track of contacts, meetings and introductions | [Demo](https://people.mohammed-km.in) | [Repository](https://github.com/mohd-km/people-network) |
