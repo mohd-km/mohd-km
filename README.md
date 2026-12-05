@@ -13,7 +13,7 @@ I enjoy building useful tools along with live projects and sharing some of them 
 | AI Voice Desk | Start or continue a task on a phone call | [Demo](https://voice.mohammed-km.in) | [Repository](https://github.com/mohd-km/voice-agent-bridge) |
 | Memory Hub | Share one universal task thread across Telegram, voice, web apps, Antigravity, Codex, and Claude with approvals and queues | [Demo](https://hub.mohammed-km.in) | [Repository](https://github.com/mohd-km/memory-hub) |
 | Research Desk | Read, refine and export research reports | [Demo](https://desk.mohammed-km.in) | [Repository](https://github.com/mohd-km/research-desk) |
-| Build Pipeline | Take a software idea through planning, building and testing | [Demo](https://builds.mohammed-km.in) | [Repository](https://github.com/mohd-km/build-pipeline) |
+| Build Pipeline | Take a software idea through planning, building and testing | [Demo](https://builder.mohammed-km.in) | [Repository](https://github.com/mohd-km/build-pipeline) |
 | People Network | Keep track of contacts, meetings and introductions | [Demo](https://people.mohammed-km.in) | [Repository](https://github.com/mohd-km/people-network) |
 | Telegram Agent | Start tasks and review approvals in Telegram | [Demo](https://telegram.mohammed-km.in) | [Repository](https://github.com/mohd-km/telegram-agent) |
 | MCP Connector Hub | Connect any AI agent to spoke MCP tools through one lean 3-tool gateway | [Demo](https://mcp.mohammed-km.in) | [Repository](https://github.com/mohd-km/mcp-connector-hub) |
