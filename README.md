@@ -7,7 +7,8 @@ I enjoy building useful tools along with live projects and sharing some of them 
 | Project | What it does | Try it | Code |
 | --- | --- | --- | --- |
 | Digital Brain Architecture | A shared Markdown workspace lets a task start in Telegram, on a call, by email or in a browser and continue on another device. The walkthrough shows how a task is handed off to a cloud server. | [Walkthrough](https://brain.mohammed-km.in) | |
-| Agent Engine | Route AI tasks between computers and cloud servers | [Demo](https://engine.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-engine) |
+| Agent Engine | Classify task complexity in 0 ms and route AI tasks between computers and cloud servers | [Demo](https://engine.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-engine) |
+| Agent Intent Router | Classify tasks across nine departments and route tools and playbooks in 0 ms | [Demo](https://router.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-intent-router) |
 | AI Voice Desk | Start or continue a task on a phone call | [Demo](https://voice.mohammed-km.in) | [Repository](https://github.com/mohd-km/voice-agent-bridge) |
 | Memory Hub | Track AI tasks and review approvals | [Demo](https://hub.mohammed-km.in) | [Repository](https://github.com/mohd-km/memory-hub) |
 | Research Desk | Read, refine and export research reports | [Demo](https://desk.mohammed-km.in) | [Repository](https://github.com/mohd-km/research-desk) |
