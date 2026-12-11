@@ -4,6 +4,14 @@ I enjoy building useful tools along with live projects and sharing some of them 
 
 ## Projects
 
+[Digital Brain Architecture](https://brain.mohammed-km.in/) maps how these tools work together.
+
+In the connected system, one tap on the Live Voice waveform in [Input Engine](https://input.mohammed-km.in/) hands off to [AI Voice Desk](https://voice.mohammed-km.in/) with the current app context already loaded. A no-redial guard blocks repeat calls.
+
+[Memory Hub](https://hub.mohammed-km.in/), [Research Desk](https://desk.mohammed-km.in/) and [Build Pipeline](https://builder.mohammed-km.in/) share a cross-app Hub and quick-task routing. One Idea Recommendation Engine suggests tasks, projects, research and builds.
+
+Each open-source edition runs independently.
+
 | Project | What it does | Try it | Code |
 | --- | --- | --- | --- |
 | Digital Brain Architecture | My personal Digital Brain: shared file-backed memory, direct tool access, and multi-device execution so work never starts from zero. | [Walkthrough](https://brain.mohammed-km.in) | |
