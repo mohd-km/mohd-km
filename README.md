@@ -1,4 +1,4 @@
-# Mohammed KM
+﻿# Mohammed KM
 
 I enjoy building useful tools along with live projects and sharing some of them as open source for others also to use ([mohammed-km.in/projects](https://www.mohammed-km.in/projects)).
 
@@ -6,7 +6,7 @@ I enjoy building useful tools along with live projects and sharing some of them 
 
 [Digital Brain Architecture](https://brain.mohammed-km.in/) maps how these tools work together.
 
-In the connected system, one tap on the Live Voice waveform in [Input Engine](https://input.mohammed-km.in/) hands off to [AI Voice Desk](https://voice.mohammed-km.in/) with the current app context already loaded. A no-redial guard blocks repeat calls.
+In the connected system, one tap on the Three-Bar Pulse icon in [Input Engine](https://input.mohammed-km.in/) transforms it in-place into the [Live Voice Assistant](https://talk.mohammed-km.in/) liquid-silver orb with the current app context preloaded, while PSTN phone calls run separately through [Call Agent](https://call.mohammed-km.in/).
 
 [Memory Hub](https://hub.mohammed-km.in/), [Research Desk](https://desk.mohammed-km.in/) and [Build Pipeline](https://builder.mohammed-km.in/) share a cross-app Hub and quick-task routing. One Idea Recommendation Engine suggests tasks, projects, research and builds.
 
@@ -18,7 +18,8 @@ Each open-source edition runs independently.
 | Agent Engine | Multi-node AI runner from my daily setup: Tier-0 zero-token lookups, local open-weight offload, RAM-aware PC/cloud lanes, 429 failover, and 7-day trail audits. | [Demo](https://engine.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-engine) |
 | Agent Intent Router | Zero-LLM task and tool router from my daily setup: Fast path for short text, nine-department handoffs, Turn-1 scar injection, and routing that learns from local corrections. | [Demo](https://router.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-intent-router) |
 | Agent Browser Bridge | Split PC/cloud browser bridge from my daily stack: skips Chrome when HTTP works, blocks repeat login walls (0 tokens), protects relay routes, isolates tabs, and syncs encrypted sessions. | [Demo](https://browser.mohammed-km.in) | [Repository](https://github.com/mohd-km/agent-browser-bridge) |
-| AI Voice Desk | Phone assistant bridge built for my own calls: separates authenticated owner actions from guest messages and runs calendar, search, or task tools live mid-call. | [Demo](https://voice.mohammed-km.in) | [Repository](https://github.com/mohd-km/voice-agent-bridge) |
+| Call Agent | Three-lane telephony assistant (owner inbound tasks, screened public calls, approval-gated outbound calls) backed by unified per-contact call and WhatsApp chat history. | [Demo](https://call.mohammed-km.in) | [Repository](https://github.com/mohd-km/voice-agent-bridge) |
+| Live Voice Assistant | Direct browser-to-ElevenLabs WebRTC voice assistant with hardware AEC barge-in, standing warm workers, 84-connector tool access, and a borderless liquid-silver WebGL2 orb. | [Demo](https://talk.mohammed-km.in) | [Repository](https://github.com/mohd-km/live-voice-assistant) |
 | Memory Hub | Shared task and context hub for multi-agent workflows: keeps approvals, job queues, and one redacted thread synced across chat, voice, web apps, and coding CLIs. | [Demo](https://hub.mohammed-km.in) | [Repository](https://github.com/mohd-km/memory-hub) |
 | Input Engine | Shared, zero-dependency conversational input engine linking six web apps plus Telegram and Discord into one agent loop with automatic per-app context aggregation, delivery ticks, quoted replies, edit, retry, and history. | [Demo](https://input.mohammed-km.in) | [Repository](https://github.com/mohd-km/input-engine) |
 | Research Desk | Report-first research workspace built to replace long chat threads: structured briefs, inline SVG charts, cited follow-up Q&A, and one-click export. | [Demo](https://desk.mohammed-km.in) | [Repository](https://github.com/mohd-km/research-desk) |
